@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"topdown_move",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"topdown_move",
+  "parent":{
+    "name":"Player",
+    "path":"folders/Scripts/Domains/Player.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

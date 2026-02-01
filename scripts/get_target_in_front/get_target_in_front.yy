@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"get_target_in_front",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"get_target_in_front",
+  "parent":{
+    "name":"Common",
+    "path":"folders/Common.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
